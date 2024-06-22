@@ -15,7 +15,7 @@ In the settings page you can set up
 ### URL Encoding 
 URLs are encoded using a XOR cypher to prevent easy network recognition. \
 URLs are then served on the [`/service/`](https://go.sillylittle.tech/service/) path, with the server residing on [`/bare/`](https://go.sillylittle.tech/bare/) and components on [`/uv/`](https://go.sillylittle.tech/uv/)
-### Tools
+### OSS Used
 https://github.com/titaniumnetwork-dev/Ultraviolet \
 https://github.com/tomphttp/bare-server-node \
 https://github.com/liriliri/eruda
